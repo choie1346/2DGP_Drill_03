@@ -11,7 +11,7 @@ x = 400
 y = 90
 r = 210
 angle =  4.67
-Shape = 'Rectangle'
+Shape = 'Circle'
 
 while True:
     clear_canvas()
@@ -26,6 +26,9 @@ while True:
             x += 2
         delay(0.01)
     elif(Shape == 'Circle'):
+        angle -= 0.01
+        x = 400 + r * math.cos(angle)
+        y = 300 + r * math.sin(angle)
         delay(0.01)
     char.draw_now(x, y)
     grass.draw_now(400, 30)
