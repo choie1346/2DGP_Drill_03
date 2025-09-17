@@ -11,7 +11,7 @@ x = 400
 y = 90
 r = 210
 angle =  4.67
-Shape = 'Triangle'
+Shape = 'Rectangle'
 
 while True:
     clear_canvas()
