@@ -3,7 +3,7 @@ import math
 
 open_canvas()
 
-# fill here
+# 완료
 char = load_image('character.png')
 grass = load_image('grass.png')
 
