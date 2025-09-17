@@ -24,11 +24,8 @@ while True:
             y -= 2
         elif (y == 90 and x < 790):
             x += 2
-        delay(0.01)
-    elif(Shape == 'Circle'):
-        angle -= 0.01
-        x = 400 + r * math.cos(angle)
-        y = 300 + r * math.sin(angle)
+        if(x == 400 and y == 90):
+            Shape = 'Triangle'
         delay(0.01)
     elif(Shape == 'Triangle'):
         if(x < 700 and y == 90):
@@ -37,6 +34,18 @@ while True:
             y+=3; x-=2
         elif(x > 100 and y > 90):
             y-=3; x-=2
+        if (x == 400 and y == 90):
+            Shape = 'Circle'
+        delay(0.01)
+    elif (Shape == 'Circle'):
+        angle -= 0.01
+        x = 400 + r * math.cos(angle)
+        y = 300 + r * math.sin(angle)
+        if (angle <= -1.5):
+            Shape = 'Rectangle'
+            x = 400
+            y = 90
+            angle = 4.17
         delay(0.01)
     char.draw_now(x, y)
     grass.draw_now(400, 30)
