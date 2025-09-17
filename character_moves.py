@@ -16,6 +16,14 @@ Shape = 'Rectangle'
 while True:
     clear_canvas()
     if(Shape == 'Rectangle'):
+        if (x == 790 and y < 560):
+            y += 2
+        elif (y == 560 and x > 0):
+            x -= 2
+        elif (y > 90 and x == 0):
+            y -= 2
+        elif (y == 90 and x < 790):
+            x += 2
         delay(0.01)
     elif(Shape == 'Circle'):
         delay(0.01)
